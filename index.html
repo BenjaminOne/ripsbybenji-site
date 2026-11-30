@@ -3,77 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Benji's Rips · Coming soon</title>
-<meta name="description" content="Rip digital packs and pull real trading cards. Join the waitlist for Benji's Rips, dropping soon on the App Store.">
+<title>Benji's Rips · Rip packs. Pull real cards.</title>
+<meta name="description" content="Open digital card packs and get real trading cards. Keep them, ship them home or sell them back. For adults 18+ in eligible US states.">
 <meta name="theme-color" content="#081226">
-<meta property="og:title" content="Benji's Rips · Coming soon">
-<meta property="og:description" content="Rip digital packs and pull real trading cards. Join the waitlist for Benji's Rips, dropping soon on the App Store.">
+<meta property="og:title" content="Benji's Rips · Rip packs. Pull real cards.">
+<meta property="og:description" content="Open digital card packs and get real trading cards. Keep them, ship them home or sell them back.">
 <meta property="og:image" content="https://ripsbybenji.com/benji-rip-og.jpg">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
 <style>
-:root{--stage:#081226;--panel:#13244A;--ink:#EEF3FA;--ink-2:#9DB0CC;--cash-a:#2BD67B;--cash-b:#11994F;--gold-a:#F7C948;--gold-b:#B98A2A;--drop:#8C6CF6;--alert:#FF8A80}
+:root{--stage:#081226;--panel:#13244A;--ink:#EEF3FA;--ink-2:#9DB0CC;--cash-a:#2BD67B;--cash-b:#11994F;--gold-a:#F7C948;--gold-b:#B98A2A;--alert:#FF8A80;--line:rgba(238,243,250,.14)}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:var(--stage);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh;overflow-x:hidden}
-.glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(60% 45% at 50% 38%,rgba(140,108,246,.28),transparent 70%),radial-gradient(40% 30% at 50% 70%,rgba(247,201,72,.12),transparent 70%)}
-main{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 16px 24px}
-.benji{width:min(340px,78vw);height:auto;filter:drop-shadow(0 24px 48px rgba(0,0,0,.45));animation:float 5s ease-in-out infinite}
+body{margin:0;background:var(--stage);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.55}
+.glow{position:absolute;inset:0 0 auto 0;height:900px;pointer-events:none;background:radial-gradient(55% 45% at 50% 30%,rgba(140,108,246,.28),transparent 70%),radial-gradient(40% 30% at 50% 65%,rgba(247,201,72,.12),transparent 70%)}
+.wrap{position:relative;width:100%;max-width:1000px;margin:0 auto;padding:0 16px}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 0 56px}
+.benji{width:min(320px,74vw);height:auto;filter:drop-shadow(0 24px 48px rgba(0,0,0,.45));animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media (prefers-reduced-motion:reduce){.benji{animation:none}}
-.eyebrow{margin:28px 0 10px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:linear-gradient(90deg,var(--gold-a),var(--gold-b));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1{margin:0;font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(56px,14vw,120px);line-height:.86;letter-spacing:-.01em}
+.eyebrow{margin:24px 0 10px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:linear-gradient(90deg,var(--gold-a),var(--gold-b));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0;font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(52px,11vw,104px);line-height:.88}
 h1 span{background:linear-gradient(180deg,var(--cash-a),var(--cash-b));-webkit-background-clip:text;background-clip:text;color:transparent}
-p.lede{max-width:34ch;margin:20px auto 0;font-size:clamp(17px,2.4vw,20px);line-height:1.5;color:var(--ink-2)}
-p.lede strong{color:var(--ink)}
-.join{display:flex;gap:8px;width:100%;max-width:440px;margin:28px auto 0;padding:6px;border-radius:999px;background:var(--panel);border:1px solid rgba(238,243,250,.14)}
+.lede{max-width:38ch;margin:18px auto 0;font-size:clamp(17px,2.2vw,20px);color:var(--ink-2)}
+.lede strong{color:var(--ink)}
+.cta{width:100%;margin-top:26px}
+.stores{display:none;gap:12px;flex-wrap:wrap;justify-content:center}
+.has-stores .stores{display:flex}
+.has-stores .join,.has-stores .fine,.has-stores .status,.has-stores .done{display:none!important}
+.store{display:inline-flex;padding:12px 20px;border-radius:14px;background:var(--ink);color:var(--stage);text-decoration:none;font-weight:800;font-size:15px;text-align:left}
+.store small{display:block;font-size:11px;font-weight:600;opacity:.7}
+.store[hidden]{display:none}
+.join{display:flex;gap:8px;width:100%;max-width:440px;margin:0 auto;padding:6px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
 .join input[type=email]{flex:1;min-width:0;padding:12px 16px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:600 16px "Plus Jakarta Sans",system-ui,sans-serif;outline:none}
 .join input[type=email]::placeholder{color:var(--ink-2)}
 .join:focus-within{border-color:var(--cash-a);box-shadow:0 0 0 3px rgba(43,214,123,.25)}
 .join button{flex:none;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(180deg,var(--cash-a),var(--cash-b));color:#04170C;font:800 15px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .join button:disabled{opacity:.6;cursor:progress}
+@media (max-width:420px){.join{flex-direction:column;border-radius:24px}.join button{padding:14px 20px}}
 .trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .status{min-height:22px;margin:12px 0 0;font-size:14px;font-weight:600}
 .status.error{color:var(--alert)}
-.fine{max-width:44ch;margin:6px auto 0;font-size:13px;line-height:1.5;color:var(--ink-2)}
+.fine{max-width:46ch;margin:4px auto 0;font-size:13px;color:var(--ink-2)}
 .fine a,footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(238,243,250,.3)}
-.done{display:none;margin-top:28px;padding:16px 22px;border-radius:20px;background:var(--panel);border:1px solid rgba(43,214,123,.4);font-weight:700;font-size:16px;line-height:1.5}
+.done{display:none;max-width:440px;margin:0 auto;padding:16px 22px;border-radius:20px;background:var(--panel);border:1px solid rgba(43,214,123,.4);font-weight:700}
 .joined .join,.joined .fine{display:none}
 .joined .done{display:block}
-@media (max-width:420px){.join{flex-direction:column;border-radius:24px}.join button{padding:14px 20px}}
-footer{position:relative;padding:20px 16px 28px;text-align:center;font-size:13px;color:var(--ink-2)}
-footer p{margin:6px 0}
+.how{padding:56px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 28px;text-align:center;font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(34px,6vw,52px);line-height:.95}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none;counter-reset:step}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.steps li{padding:24px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.steps li::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-bottom:12px;border-radius:50%;background:rgba(247,201,72,.14);color:var(--gold-a);font-weight:800}
+.steps h3{margin:0 0 6px;font-size:18px}
+.steps p{margin:0;color:var(--ink-2);font-size:15px}
+footer{padding:32px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2);text-align:center}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-bottom:14px}
+footer p{margin:6px auto;max-width:70ch}
 </style>
 </head>
 <body>
 <div class="glow"></div>
-<main id="waitlist">
-  <img class="benji" src="benji-rip.webp" alt="Benji bursting through torn paper, holding a fan of Benji cards" width="900" height="940">
-  <p class="eyebrow">Dropping soon on the App Store</p>
-  <h1>Benji's <span>Rips</span></h1>
-  <p class="lede"><strong>Rip packs. Pull real cards.</strong> Join the waitlist and be first in line when we launch.</p>
-  <form class="join" data-endpoint="https://script.google.com/macros/s/AKfycbz-cwdo2Ywcw684QXwRmy-Fe0hgRfjhbpjGh8mVcfasWerC2Ru-olC5QkxmMwMSp4Xb/exec" novalidate>
-    <label class="sr" for="email">Email address</label>
-    <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required maxlength="254">
-    <div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-    <button type="submit">Join the waitlist</button>
-  </form>
-  <p class="status" role="status" aria-live="polite"></p>
-  <p class="fine">For adults 18+ in the US. We'll only email you about Benji's Rips. Unsubscribe anytime. <a href="privacy-policy">Privacy Policy</a></p>
-  <p class="done">You're on the list. We'll email you the moment Benji's Rips drops on the App Store.</p>
+<main>
+  <div class="wrap hero">
+    <img class="benji" src="benji-rip.webp" alt="Benji bursting through torn paper, holding a fan of Benji cards" width="900" height="940">
+    <p class="eyebrow" data-soon>Dropping soon on the App Store and Google Play</p>
+    <p class="eyebrow" data-live hidden>Out now on the App Store and Google Play</p>
+    <h1>Rip packs. <span>Pull real cards.</span></h1>
+    <p class="lede">Open a digital pack and get a <strong>real trading card</strong>. Keep it, ship it home or sell it back.</p>
+    <div class="cta" data-app-store="" data-play-store="">
+      <div class="stores">
+        <a class="store" data-store="app" href="#" hidden><span><small>Download on the</small>App Store</span></a>
+        <a class="store" data-store="play" href="#" hidden><span><small>Get it on</small>Google Play</span></a>
+      </div>
+      <form class="join" data-endpoint="https://script.google.com/macros/s/AKfycbz-cwdo2Ywcw684QXwRmy-Fe0hgRfjhbpjGh8mVcfasWerC2Ru-olC5QkxmMwMSp4Xb/exec" novalidate>
+        <label class="sr" for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required maxlength="254">
+        <div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <button type="submit">Join the waitlist</button>
+      </form>
+      <p class="status" role="status" aria-live="polite"></p>
+      <p class="fine">Be first in line when we launch. We'll only email you about Benji's Rips. Unsubscribe anytime. <a href="privacy-policy">Privacy Policy</a></p>
+      <p class="done">You're on the list. We'll email you the moment Benji's Rips is out.</p>
+    </div>
+  </div>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Pick a pack</h3><p>Every pack shows its price, its odds and the cards it can hold before you buy.</p></li>
+        <li><h3>Rip it</h3><p>One pack, one real card, revealed straight away and stored safely in your vault.</p></li>
+        <li><h3>Keep, ship or sell back</h3><p>Keep it in your vault, have it shipped to your door, or sell it back for cash within 7 days.</p></li>
+      </ol>
+    </div>
+  </section>
 </main>
+
 <footer>
-  <p>Questions? <a href="mailto:hello@ripsbybenji.com">hello@ripsbybenji.com</a> · <a href="privacy-policy">Privacy Policy</a></p>
-  <p>© 2026 Benjamin Capital Partners, Inc.</p>
+  <div class="wrap">
+    <div class="links">
+      <a href="terms">Terms of Use</a>
+      <a href="privacy-policy">Privacy Policy</a>
+      <a href="refunds">Refund Policy</a>
+      <a href="odds">Odds and Fairness</a>
+      <a href="https://docs.phygitals.com/user-agreements/risk-disclosure-statement">Risk Disclosure Statement</a>
+      <a href="account-deletion">Delete your account</a>
+      <a href="mailto:support@ripsbybenji.com">support@ripsbybenji.com</a>
+    </div>
+    <p>For adults 18+ in eligible US states. A card can be worth less than the pack price, and card values change over time.</p>
+    <p>© 2026 Benjamin Capital Partners, Inc.</p>
+  </div>
 </footer>
+
 <script>
 (() => {
-  const main = document.getElementById('waitlist');
-  const form = main.querySelector('.join');
-  const status = main.querySelector('.status');
+  const cta = document.querySelector('.cta');
+  const stores = { app: cta.dataset.appStore, play: cta.dataset.playStore };
+  if (Object.values(stores).some(Boolean)) {
+    cta.classList.add('has-stores');
+    for (const [key, url] of Object.entries(stores)) {
+      const link = cta.querySelector(`[data-store="${key}"]`);
+      if (url) { link.href = url; link.hidden = false; }
+    }
+    document.querySelector('[data-soon]').hidden = true;
+    document.querySelector('[data-live]').hidden = false;
+  }
+
+  const form = cta.querySelector('.join');
+  const status = cta.querySelector('.status');
   const button = form.querySelector('button');
   const params = new URLSearchParams(location.search);
   const tags = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
@@ -81,7 +141,7 @@ footer p{margin:6px 0}
   const referrerHost = () => {
     try { return document.referrer ? new URL(document.referrer).hostname : ''; } catch { return ''; }
   };
-  const joined = () => { say('', ''); main.classList.add('joined'); };
+  const joined = () => { say('', ''); cta.classList.add('joined'); };
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
