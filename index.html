@@ -59,6 +59,8 @@ h2{margin:0 0 28px;text-align:center;font-family:"Big Shoulders Display",Impact,
 .steps li::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-bottom:12px;border-radius:50%;background:rgba(247,201,72,.14);color:var(--gold-a);font-weight:800}
 .steps h3{margin:0 0 6px;font-size:18px}
 .steps p{margin:0;color:var(--ink-2);font-size:15px}
+.info>div{padding:24px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.info a{color:var(--cash-a)}
 footer{padding:32px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2);text-align:center}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-bottom:14px}
 footer p{margin:6px auto;max-width:70ch}
@@ -69,7 +71,7 @@ footer p{margin:6px auto;max-width:70ch}
 <main>
   <div class="wrap hero">
     <img class="benji" src="benji-rip.webp" alt="Benji bursting through torn paper, holding a fan of Benji cards" width="900" height="940">
-    <p class="eyebrow" data-soon>Dropping soon on the App Store and Google Play</p>
+    <p class="eyebrow" data-soon>Real trading cards · iPhone and Android</p>
     <p class="eyebrow" data-live hidden>Out now on the App Store and Google Play</p>
     <h1>Rip packs. <span>Pull real cards.</span></h1>
     <p class="lede">Open a digital pack and get a <strong>real trading card</strong>. Keep it, ship it home or sell it back.</p>
@@ -85,8 +87,8 @@ footer p{margin:6px auto;max-width:70ch}
         <button type="submit">Join the waitlist</button>
       </form>
       <p class="status" role="status" aria-live="polite"></p>
-      <p class="fine">Be first in line when we launch. We'll only email you about Benji's Rips. Unsubscribe anytime. <a href="privacy-policy">Privacy Policy</a></p>
-      <p class="done">You're on the list. We'll email you the moment Benji's Rips is out.</p>
+      <p class="fine">The app is in final review with Apple and Google. Leave your email and we'll send you the download link. We'll only email you about Benji's Rips. <a href="privacy-policy">Privacy Policy</a></p>
+      <p class="done">You're on the list. We'll email you the download link as soon as the app is in the stores.</p>
     </div>
   </div>
 
@@ -98,6 +100,20 @@ footer p{margin:6px auto;max-width:70ch}
         <li><h3>Rip it</h3><p>One pack, one real card, revealed straight away and stored safely in your vault.</p></li>
         <li><h3>Keep, ship or sell back</h3><p>Keep it in your vault, have it shipped to your door, or sell it back for cash within 7 days.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>Pricing, shipping and refunds</h2>
+      <div class="steps info">
+        <div><h3>Prices and payment</h3><p>Every pack shows its price in US dollars before you buy. You add funds with Apple Pay or Google Pay, from $5 to $10,000 at a time, and spend them on packs. Payments are processed by Coinflow.</p></div>
+        <div><h3>Cash-outs</h3><p>Cash from cards you sell back can be cashed out to a bank account, debit card or PayPal account in your name after an ID check. The minimum is $5. PayPal cash-outs have a 3% fee, minimum $1.</p></div>
+        <div><h3>Shipping</h3><p>We ship to US addresses. The shipping cost is shown before you confirm, and you can cancel until our card partner Phygitals starts preparing the shipment. Report a damaged or missing item within 10 days of delivery.</p></div>
+        <div><h3>Refunds</h3><p>Opened packs are final. We refund failed or duplicate charges, lost or damaged shipments, cards that aren't authentic and our own errors. See the <a href="refunds">Refund Policy</a>.</p></div>
+        <div><h3>Who can use it</h3><p>Adults 18 and over in the United States. Not available in Nevada or in any other state the app shows as unavailable.</p></div>
+        <div><h3>Support</h3><p>Email <a href="mailto:support@ripsbybenji.com">support@ripsbybenji.com</a> or use support in the app. We reply within 5 business days.</p></div>
+      </div>
     </div>
   </section>
 </main>
@@ -114,6 +130,7 @@ footer p{margin:6px auto;max-width:70ch}
       <a href="mailto:support@ripsbybenji.com">support@ripsbybenji.com</a>
     </div>
     <p>For adults 18+ in eligible US states. A card can be worth less than the pack price, and card values change over time.</p>
+    <p>Benji's Rips is operated by Benjamin Capital Partners, Inc., 1331 S Federal Highway, FL 33435, United States.</p>
     <p>© 2026 Benjamin Capital Partners, Inc.</p>
   </div>
 </footer>
